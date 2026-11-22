@@ -166,6 +166,7 @@
     jdk
     git
     github-desktop
+    gh
     cargo
     gcc
     vscode
@@ -174,6 +175,7 @@
     rustup
     godot
     bitwarden-cli
+    jq
     tree
     vmware-workstation
     (spotify-spotx.override {
